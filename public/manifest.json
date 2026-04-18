@@ -1,0 +1,22 @@
+{
+  "name": "Foco",
+  "short_name": "Foco",
+  "description": "Tu compañero de productividad para TDAH",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF9FD",
+  "theme_color": "#534AB7",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
